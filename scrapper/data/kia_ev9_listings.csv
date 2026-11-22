@@ -1,2 +1,2 @@
 id,listing_id,make,model,title,url,price,mileage,fuel_type,first_registration,power,transmission,seller_type,location,scraped_date,scraped_timestamp,is_active,created_at,updated_at
-9784,d298a06b-8810-4589-9991-499ab8477e9f,kia,ev9,"Kia EV9EV9 99,8-kWh AWD GT-line",,69900.0,4000,Elektro,06-2025,,,Händler,,2026-11-15T11:55:19.549421,1794743719,1,2026-08-22 04:46:02,2026-11-15 11:55:24
+9784,d298a06b-8810-4589-9991-499ab8477e9f,kia,ev9,"Kia EV9EV9 99,8-kWh AWD GT-line",,69900.0,4000,Elektro,06-2025,,,Händler,,2026-11-22T12:27:40.744198,1795350460,1,2026-08-22 04:46:02,2026-11-22 12:27:44

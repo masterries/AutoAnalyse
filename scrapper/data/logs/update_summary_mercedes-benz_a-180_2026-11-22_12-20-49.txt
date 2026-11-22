@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: mercedes-benz a-180
-Datum: 2026-11-15 11:48:44
+Datum: 2026-11-22 12:20:49
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 42
-Neue Listings: 6
+Gesamt gefundene Listings: 36
+Neue Listings: 4
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €22,282
-Median-Preis: €23,745
+Durchschnittspreis: €22,995
+Median-Preis: €23,990
 Günstigstes: €4,990
 Teuerstes: €41,705
 Preisspanne: €36,715
@@ -21,38 +21,32 @@ Preisspanne: €36,715
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
 • €4,990 - Mercedes-Benz A 180A 180 CDI Autotronic Avantgarde DPF Speci...
-• €6,555 - Mercedes-Benz A 180A 180 CDI Autotronic Avantgarde Grand Edi...
 • €7,300 - Mercedes-Benz A 180CDI BlueEFFICIENCY Edition
 • €9,800 - Mercedes-Benz A 180BlueEFFICIENCY
-• €10,900 - Mercedes-Benz A 180(BlueEFFICIENCY)
+• €12,000 - Mercedes-Benz A 180CDI AMG Line
+• €15,000 - Mercedes-Benz A 180d 7G-DCT Edition 1
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 3
+Preisänderungen heute: 1
 
-📉 PREISSENKUNGEN (3)
+📉 PREISSENKUNGEN (1)
 ==============================
-• Mercedes-Benz A 180d Progressive LED+Kamera+MBUX+A...
-  €23,990 → €23,490 (-€500)
-
-• Mercedes-Benz A 180d 115 Progressive Line 8G-Troni...
-  €25,980 → €25,780 (-€200)
-
-• Mercedes-Benz A 180d AMG Line 8g-DCT
-  €30,390 → €29,990 (-€400)
+• Mercedes-Benz A 180CDI Progressive 8G-DCT CUIR GPS...
+  €25,780 → €24,980 (-€800)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 29
-  Benzin: 11
-  2: 2
+  Diesel: 25
+  Benzin: 10
+  2: 1
 
 Verkäufertypen:
-  Händler: 29
-  Privat: 13
+  Händler: 26
+  Privat: 10
 
-Generiert am: 2026-11-15 11:48:44
+Generiert am: 2026-11-22 12:20:49
 AutoScout24 Luxembourg Scraper v2.0

@@ -2,13 +2,13 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: kia ev6
-Datum: 2026-11-15 11:55:11
+Datum: 2026-11-22 12:27:33
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
 Gesamt gefundene Listings: 2
-Neue Listings: 1
+Neue Listings: 0
 
 PREISSTATISTIKEN
 ================
@@ -17,11 +17,6 @@ Median-Preis: €35,245
 Günstigstes: €31,500
 Teuerstes: €38,990
 Preisspanne: €7,490
-
-TOP 5 GÜNSTIGSTE LISTINGS
-=========================
-• €31,500 - Kia EV6EV6 77,4-kWh AWD GT-line
-• €38,990 - Kia EV6EV6 77,4-kWh AWD GT-line
 
 PREISÄNDERUNGEN
 ===============
@@ -35,5 +30,5 @@ Kraftstofftypen:
 Verkäufertypen:
   Privat: 2
 
-Generiert am: 2026-11-15 11:55:11
+Generiert am: 2026-11-22 12:27:33
 AutoScout24 Luxembourg Scraper v2.0

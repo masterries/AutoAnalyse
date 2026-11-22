@@ -2,17 +2,17 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: mercedes-benz a-200
-Datum: 2026-11-15 11:49:02
+Datum: 2026-11-22 12:21:08
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 46
-Neue Listings: 5
+Gesamt gefundene Listings: 42
+Neue Listings: 4
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €29,683
+Durchschnittspreis: €29,194
 Median-Preis: €31,925
 Günstigstes: €4,000
 Teuerstes: €43,990
@@ -21,10 +21,10 @@ Preisspanne: €39,990
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
 • €4,000 - Mercedes-Benz A 200Turbo Autotronic Avantgarde
+• €8,990 - Mercedes-Benz A 200BlueEfficiency**PDC**LEDER**
 • €13,990 - Mercedes-Benz A 200AMG LINE / AUTOMATIQUE / ALCANTARA /
 • €16,490 - Mercedes-Benz A 200Mercedes A 200 d AMG-Line/KAMERA/KEYLESS/...
 • €16,900 - Mercedes-Benz A 2007G-DCT AUTOMATIC DUAL-CLUTCH TRANSMISSION
-• €17,499 - Mercedes-Benz A 200d 8G-DCT
 
 PREISÄNDERUNGEN
 ===============
@@ -33,22 +33,22 @@ Preisänderungen heute: 2
 📉 PREISSENKUNGEN (2)
 ==============================
 • Mercedes-Benz A 200AMG Line
-  €23,490 → €22,990 (-€500)
+  €39,980 → €38,980 (-€1,000)
 
-• Mercedes-Benz A 200d AMG-Line Multi+Kamera+AHK+19"...
-  €34,690 → €34,390 (-€300)
+• Mercedes-Benz A 200AMG Line
+  €39,980 → €38,980 (-€1,000)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 25
-  Benzin: 21
+  Diesel: 24
+  Benzin: 18
 
 Verkäufertypen:
-  Händler: 40
-  Privat: 6
+  Händler: 37
+  Privat: 5
 
-Generiert am: 2026-11-15 11:49:02
+Generiert am: 2026-11-22 12:21:08
 AutoScout24 Luxembourg Scraper v2.0

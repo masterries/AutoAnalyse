@@ -1,0 +1,83 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: audi a3
+Datum: 2026-11-22 12:22:38
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 147
+Neue Listings: 20
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €27,274
+Median-Preis: €25,990
+Günstigstes: €1,100
+Teuerstes: €120,000
+Preisspanne: €118,900
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €1,100 - Audi A31.9 TDI 105 DPF Ambiente
+• €2,000 - Audi A3Sportback 2.0TDI Ambition
+• €4,350 - Audi A32.0 TDI DPF S tronic line Sportpaket (plus)
+• €5,500 - Audi A3A3 1.9 TDI quattro Attraction
+• €6,200 - Audi A3A3 2.0 TDI Sportback DPF Ambition
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 11
+
+📉 PREISSENKUNGEN (11)
+==============================
+• Audi A3S line
+  €39,990 → €39,620 (-€370)
+
+• Audi A335 TFSI Limousine S tronic
+  €21,500 → €20,000 (-€1,500)
+
+• Audi A3A3 1.6 TDI Sportback
+  €13,300 → €12,950 (-€350)
+
+• Audi A335 TFSI cylinder on demand Sportback S tron...
+  €25,500 → €25,000 (-€500)
+
+• Audi A3A3 1.8 T Automatik Ambiente
+  €19,500 → €18,900 (-€600)
+
+• Audi A335 TFSI Sportback S line
+  €20,399 → €19,750 (-€649)
+
+• Audi A3A3 Sportback
+  €15,990 → €13,490 (-€2,500)
+
+• Audi A335 TFSI edition one Sportback
+  €19,990 → €18,490 (-€1,500)
+
+• Audi A3SB+Advanced+S-Tronic+P.Business+Led+Navi+DA...
+  €28,990 → €28,490 (-€500)
+
+• Audi A3SB+S-line+S-Tronic+P.Business+Led+Navi+Dab
+  €31,990 → €31,490 (-€500)
+
+• Audi A3SB+Advanced+TFSI+S-Tronic+P.Business-Plus
+  €28,990 → €28,490 (-€500)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Benzin: 79
+  Diesel: 49
+  2: 13
+  o: 6
+
+Verkäufertypen:
+  Händler: 112
+  Privat: 35
+
+Generiert am: 2026-11-22 12:22:38
+AutoScout24 Luxembourg Scraper v2.0

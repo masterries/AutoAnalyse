@@ -2,21 +2,29 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: audi a4
-Datum: 2026-11-15 11:50:42
+Datum: 2026-11-22 12:22:57
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
 Gesamt gefundene Listings: 48
-Neue Listings: 0
+Neue Listings: 1
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €18,055
-Median-Preis: €16,925
+Durchschnittspreis: €18,357
+Median-Preis: €17,925
 Günstigstes: €1,200
 Teuerstes: €37,990
 Preisspanne: €36,790
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €1,200 - Audi A4Avant 2.0
+• €2,000 - Audi A4A4 1.8 T
+• €2,700 - Audi A4Avant 2.0 tdi
+• €3,000 - Audi A4Avant 2.0 T FSI quattro
+• €3,500 - Audi A4A4 2.0 T FSI quattro tiptronic
 
 PREISÄNDERUNGEN
 ===============
@@ -34,5 +42,5 @@ Verkäufertypen:
   Privat: 29
   Händler: 19
 
-Generiert am: 2026-11-15 11:50:42
+Generiert am: 2026-11-22 12:22:57
 AutoScout24 Luxembourg Scraper v2.0

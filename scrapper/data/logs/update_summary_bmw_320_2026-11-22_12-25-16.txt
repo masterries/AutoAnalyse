@@ -2,29 +2,29 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw 320
-Datum: 2026-11-15 11:52:58
+Datum: 2026-11-22 12:25:16
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 74
-Neue Listings: 3
+Gesamt gefundene Listings: 68
+Neue Listings: 5
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €30,006
-Median-Preis: €29,245
-Günstigstes: €2,000
+Durchschnittspreis: €30,887
+Median-Preis: €29,980
+Günstigstes: €2,663
 Teuerstes: €69,503
-Preisspanne: €67,503
+Preisspanne: €66,840
 
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
-• €2,000 - BMW 320320d
 • €2,663 - BMW 320320i touring
-• €3,500 - BMW 320320td compact
 • €3,990 - BMW 320d Touring**PDC**LEDER**SHZ**PACK M**
 • €4,990 - BMW 320320d DPF Touring Edition Lifestyle
+• €5,400 - BMW 320320d DPF Touring Edition Exclusive
+• €7,500 - BMW 320320d Touring Aut. Sport Line
 
 PREISÄNDERUNGEN
 ===============
@@ -33,26 +33,26 @@ Preisänderungen heute: 3
 📉 PREISSENKUNGEN (3)
 ==============================
 • BMW 320320d Touring Aut. Advantage
-  €19,850 → €19,350 (-€500)
+  €19,350 → €18,950 (-€400)
 
-• BMW 320320i Sport-Aut. Sport Line
-  €15,800 → €14,500 (-€1,300)
+• BMW 320xDrive Touring M Sport Pro
+  €40,000 → €39,000 (-€1,000)
 
-• BMW 320320i xDrive M Sport 19" Camera ACC
-  €26,000 → €24,900 (-€1,100)
+• BMW 320d xDrive M Sport
+  €58,800 → €56,000 (-€2,800)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 53
-  Benzin: 16
-  3: 5
+  Diesel: 50
+  Benzin: 15
+  3: 3
 
 Verkäufertypen:
-  Händler: 43
-  Privat: 31
+  Händler: 41
+  Privat: 27
 
-Generiert am: 2026-11-15 11:52:58
+Generiert am: 2026-11-22 12:25:16
 AutoScout24 Luxembourg Scraper v2.0
