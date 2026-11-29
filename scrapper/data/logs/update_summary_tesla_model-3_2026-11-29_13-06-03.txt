@@ -1,0 +1,42 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: tesla model-3
+Datum: 2026-11-29 13:06:03
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 4
+Neue Listings: 1
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €25,100
+Median-Preis: €25,950
+Günstigstes: €19,500
+Teuerstes: €29,000
+Preisspanne: €9,500
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €19,500 - Tesla Model 3Model 3 Standard Reichweite Plus Hinterradantri...
+• €25,400 - Tesla Model 3Model 3  JUSQU'A 36MOIS DE GARANTIE POSSIBLE
+• €26,500 - Tesla Model 3MODEL 3 Performance Dual Motor AWD
+• €29,000 - Tesla Model 3Dual Motor Performance
+
+PREISÄNDERUNGEN
+===============
+Keine Preisänderungen verfügbar.
+
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Elektro: 4
+
+Verkäufertypen:
+  Privat: 3
+  Händler: 1
+
+Generiert am: 2026-11-29 13:06:03
+AutoScout24 Luxembourg Scraper v2.0

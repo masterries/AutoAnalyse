@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw 330
-Datum: 2026-11-22 12:25:35
+Datum: 2026-11-29 13:04:45
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 43
+Gesamt gefundene Listings: 41
 Neue Listings: 2
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €35,983
-Median-Preis: €38,900
+Durchschnittspreis: €37,168
+Median-Preis: €39,900
 Günstigstes: €1,000
 Teuerstes: €61,700
 Preisspanne: €60,700
@@ -21,34 +21,43 @@ Preisspanne: €60,700
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
 • €1,000 - BMW 330330xd touring
-• €2,450 - BMW 330Touring 330xi 258ch Sport
 • €6,500 - BMW 330330d xDrive Coupe Aut. Edition Exclusive
 • €6,750 - BMW 330330d Coupe
 • €12,900 - BMW 330Ci 231 Aut. Pack M Sport
+• €15,780 - BMW 330Ci
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 1
+Preisänderungen heute: 4
 
-📉 PREISSENKUNGEN (0)
+📉 PREISSENKUNGEN (4)
 ==============================
-📈 PREISERHÖHUNGEN (1)
-==============================
-• BMW 330i xDrive M Sport M-Paket
-  €61,400 → €61,700 (+€300)
+• BMW 330e Touring Aut. pack M Sport ACC
+  €36,900 → €34,900 (-€2,000)
 
+• BMW 330330e Aut. Pack M 19" HuD pack Innova. Drivi...
+  €38,900 → €37,900 (-€1,000)
+
+• BMW 330330e xDrive M Sport Berline
+  €40,990 → €39,990 (-€1,000)
+
+• BMW 330330d xDrive Touring M Sport
+  €57,990 → €56,990 (-€1,000)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
   Benzin: 17
   Diesel: 15
-  2: 8
+  2: 6
   3: 2
   o: 1
 
 Verkäufertypen:
   Händler: 31
-  Privat: 12
+  Privat: 10
 
-Generiert am: 2026-11-22 12:25:35
+Generiert am: 2026-11-29 13:04:45
 AutoScout24 Luxembourg Scraper v2.0

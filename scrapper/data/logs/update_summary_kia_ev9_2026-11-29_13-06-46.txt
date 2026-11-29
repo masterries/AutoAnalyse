@@ -1,8 +1,8 @@
 AutoScout24 Scraping Update Summary
 =====================================
 
-Fahrzeug: kia ev4
-Datum: 2026-11-22 12:27:15
+Fahrzeug: kia ev9
+Datum: 2026-11-29 13:06:46
 Scraper Version: 2.0
 
 NEUE LISTINGS
@@ -12,10 +12,10 @@ Neue Listings: 0
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €43,990
-Median-Preis: €43,990
-Günstigstes: €43,990
-Teuerstes: €43,990
+Durchschnittspreis: €69,900
+Median-Preis: €69,900
+Günstigstes: €69,900
+Teuerstes: €69,900
 Preisspanne: €0
 
 PREISÄNDERUNGEN
@@ -30,5 +30,5 @@ Kraftstofftypen:
 Verkäufertypen:
   Händler: 1
 
-Generiert am: 2026-11-22 12:27:15
+Generiert am: 2026-11-29 13:06:46
 AutoScout24 Luxembourg Scraper v2.0

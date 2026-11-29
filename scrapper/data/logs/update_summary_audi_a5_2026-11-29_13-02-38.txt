@@ -1,0 +1,61 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: audi a5
+Datum: 2026-11-29 13:02:38
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 77
+Neue Listings: 4
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €36,222
+Median-Preis: €39,990
+Günstigstes: €6,000
+Teuerstes: €66,520
+Preisspanne: €60,520
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €6,000 - Audi A53.0 TDI DPF quattro
+• €7,000 - Audi A5A5 2.0 TFSI Sportback multitronic
+• €7,500 - Audi A52.0 TDI 170 DPF Attraction
+• €7,990 - Audi A52.0 TDI S-Line Sportback*NAVI*LEDER*SHZ*PDC*
+• €8,900 - Audi A5A5 2.0 TDI Sportback DPF
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 4
+
+📉 PREISSENKUNGEN (4)
+==============================
+• Audi A53.0 TDI DPF quattro
+  €8,000 → €6,000 (-€2,000)
+
+• Audi A5TDI quattro 150 kW S tronic
+  €56,339 → €55,840 (-€499)
+
+• Audi A5Avant e-hybrid quattro 270 kW S tronic
+  €66,990 → €66,520 (-€470)
+
+• Audi A5Avant+S-Tronic+TechPlus+1xS-Line+P.Business...
+  €41,990 → €41,490 (-€500)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Diesel: 44
+  Benzin: 29
+  2: 4
+
+Verkäufertypen:
+  Händler: 56
+  Privat: 21
+
+Generiert am: 2026-11-29 13:02:38
+AutoScout24 Luxembourg Scraper v2.0

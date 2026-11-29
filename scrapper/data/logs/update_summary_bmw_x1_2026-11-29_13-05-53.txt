@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw x1
-Datum: 2026-11-22 12:26:47
+Datum: 2026-11-29 13:05:53
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 94
-Neue Listings: 6
+Gesamt gefundene Listings: 91
+Neue Listings: 8
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €33,710
-Median-Preis: €35,745
+Durchschnittspreis: €34,878
+Median-Preis: €36,990
 Günstigstes: €6,000
 Teuerstes: €71,370
 Preisspanne: €65,370
@@ -28,41 +28,44 @@ TOP 5 GÜNSTIGSTE LISTINGS
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 6
+Preisänderungen heute: 7
 
-📉 PREISSENKUNGEN (6)
+📉 PREISSENKUNGEN (7)
 ==============================
-• BMW X1xDrive 18d 143
-  €9,250 → €8,990 (-€260)
+• BMW X1X1 xDrive18d Aut. M Sport Navi Jante
+  €9,990 → €9,490 (-€500)
+
+• BMW X1X1 xDrive20i Sport Line
+  €28,990 → €28,000 (-€990)
 
 • BMW X120d M Sport*AHK
-  €38,990 → €38,500 (-€490)
-
-• BMW X1M35i xDrive
-  €73,303 → €62,450 (-€10,853)
+  €38,500 → €37,990 (-€510)
 
 • BMW X1X1 xDrive23d Aut. M Sportpaket
-  €44,450 → €43,750 (-€700)
+  €43,750 → €42,750 (-€1,000)
 
-• BMW X1sDrive20d M Sport
-  €51,460 → €46,000 (-€5,460)
+• BMW X1sDrive20d HK HiFi DAB LED Shz
+  €47,990 → €46,990 (-€1,000)
 
-• BMW X1xDrive20d M Sport
-  €61,241 → €54,400 (-€6,841)
+• BMW X1xDrive20d Head-Up HK HiFi DAB
+  €49,990 → €48,990 (-€1,000)
+
+• BMW X1xDrive20d Head-Up HK HiFi DAB
+  €49,990 → €48,990 (-€1,000)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Benzin: 38
-  Diesel: 33
+  Benzin: 35
+  Diesel: 32
   2: 15
-  3: 8
+  3: 9
 
 Verkäufertypen:
-  Händler: 77
-  Privat: 17
+  Händler: 75
+  Privat: 16
 
-Generiert am: 2026-11-22 12:26:47
+Generiert am: 2026-11-29 13:05:53
 AutoScout24 Luxembourg Scraper v2.0

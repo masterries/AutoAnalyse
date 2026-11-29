@@ -2,17 +2,17 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: volkswagen polo
-Datum: 2026-11-22 12:24:53
+Datum: 2026-11-29 13:04:07
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 100
-Neue Listings: 10
+Gesamt gefundene Listings: 98
+Neue Listings: 8
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €17,294
+Durchschnittspreis: €16,892
 Median-Preis: €19,735
 Günstigstes: €2,000
 Teuerstes: €36,900
@@ -22,46 +22,49 @@ TOP 5 GÜNSTIGSTE LISTINGS
 =========================
 • €2,000 - Volkswagen Polo1.4 FSI Goal
 • €2,500 - Volkswagen Polo1.4 TDI
+• €2,800 - Volkswagen PoloPolo 1.2 Style
 • €3,500 - Volkswagen Polo1.4 FSI Trendline
 • €3,500 - Volkswagen PoloPolo Classic 90 TDI Comfortline
-• €3,800 - Volkswagen PoloClassic 90 TDI Highline
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 6
+Preisänderungen heute: 7
 
-📉 PREISSENKUNGEN (6)
+📉 PREISSENKUNGEN (7)
 ==============================
+• Volkswagen PoloLife
+  €28,990 → €25,990 (-€3,000)
+
 • Volkswagen Polo1.4 TDI Trendline
-  €9,100 → €8,200 (-€900)
+  €8,200 → €7,500 (-€700)
 
-• Volkswagen PoloLife+DSG+Park&Comfort+IQ-Drive+Ligh...
-  €21,990 → €21,490 (-€500)
+• Volkswagen PoloPolo
+  €11,200 → €11,000 (-€200)
 
-• Volkswagen PoloStyle+BVM+P.Assistance+P.Lumiere+Ai...
-  €20,990 → €20,490 (-€500)
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive+Ligh...
+  €21,990 → €20,990 (-€1,000)
 
 • Volkswagen PoloGTI 2.0 TSI 207 DSG
-  €25,987 → €24,987 (-€1,000)
+  €24,987 → €23,987 (-€1,000)
 
-• Volkswagen PoloR-Line
-  €26,725 → €26,470 (-€255)
+• Volkswagen PoloLife+BVM+IQ-Drive+P.Ass.+Light-Ass.
+  €21,490 → €20,490 (-€1,000)
 
-• Volkswagen PoloR-Line+DSG+P.Assistance+P.Lumiere+A...
-  €23,990 → €23,490 (-€500)
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive+Ligh...
+  €21,990 → €20,490 (-€1,500)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Benzin: 84
-  Diesel: 15
+  Benzin: 81
+  Diesel: 16
   Elektro: 1
 
 Verkäufertypen:
-  Händler: 81
-  Privat: 19
+  Händler: 78
+  Privat: 20
 
-Generiert am: 2026-11-22 12:24:53
+Generiert am: 2026-11-29 13:04:07
 AutoScout24 Luxembourg Scraper v2.0
