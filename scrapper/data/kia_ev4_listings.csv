@@ -1,2 +1,2 @@
 id,listing_id,make,model,title,url,price,mileage,fuel_type,first_registration,power,transmission,seller_type,location,scraped_date,scraped_timestamp,is_active,created_at,updated_at
-9830,c3f136d2-69ac-494d-8dad-4adbb091e3de,kia,ev4,"Kia EV4BEV 81,4 kWH GT Line",,43990.0,20000,Elektro,07-2025,,,Händler,,2026-11-29T13:06:16.908426,1795957576,1,2026-08-26 04:52:48,2026-11-29 13:06:20
+9830,c3f136d2-69ac-494d-8dad-4adbb091e3de,kia,ev4,"Kia EV4BEV 81,4 kWH GT Line",,43990.0,20000,Elektro,07-2025,,,Händler,,2026-12-06T13:03:24.869514,1796562204,1,2026-08-26 04:52:48,2026-12-06 13:03:28

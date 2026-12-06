@@ -1,0 +1,43 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: mercedes-benz c-220
+Datum: 2026-12-06 12:58:18
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 30
+Neue Listings: 0
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €36,832
+Median-Preis: €37,700
+Günstigstes: €5,900
+Teuerstes: €59,990
+Preisspanne: €54,090
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 1
+
+📉 PREISSENKUNGEN (1)
+==============================
+• Mercedes-Benz C 220d AMG Line 9G-Tronic - Pano - C...
+  €13,880 → €13,480 (-€400)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Diesel: 29
+  3: 1
+
+Verkäufertypen:
+  Händler: 24
+  Privat: 6
+
+Generiert am: 2026-12-06 12:58:18
+AutoScout24 Luxembourg Scraper v2.0

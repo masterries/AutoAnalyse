@@ -1,0 +1,54 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: audi a4
+Datum: 2026-12-06 12:59:28
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 42
+Neue Listings: 0
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €18,895
+Median-Preis: €18,500
+Günstigstes: €1,200
+Teuerstes: €36,990
+Preisspanne: €35,790
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 4
+
+📉 PREISSENKUNGEN (4)
+==============================
+• Audi A4A4 2.0 TDI ultra S tronic design
+  €12,500 → €11,500 (-€1,000)
+
+• Audi A4A4 1.8 TFSI S line Sportpaket
+  €14,800 → €14,500 (-€300)
+
+• Audi A4S Line 2.0 265ch/Sièges chauffants/Matrix L...
+  €37,990 → €36,990 (-€1,000)
+
+• Audi A4S Line 3.0 286ch/Toit Panoramique/Camera
+  €36,990 → €35,990 (-€1,000)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Diesel: 28
+  Benzin: 9
+  3: 4
+  CNG: 1
+
+Verkäufertypen:
+  Privat: 25
+  Händler: 17
+
+Generiert am: 2026-12-06 12:59:28
+AutoScout24 Luxembourg Scraper v2.0

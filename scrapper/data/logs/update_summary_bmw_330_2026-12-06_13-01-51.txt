@@ -1,22 +1,22 @@
 AutoScout24 Scraping Update Summary
 =====================================
 
-Fahrzeug: bmw 420
-Datum: 2026-11-29 13:04:59
+Fahrzeug: bmw 330
+Datum: 2026-12-06 13:01:51
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 21
+Gesamt gefundene Listings: 35
 Neue Listings: 0
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €34,186
-Median-Preis: €35,990
-Günstigstes: €15,900
-Teuerstes: €49,990
-Preisspanne: €34,090
+Durchschnittspreis: €38,013
+Median-Preis: €39,900
+Günstigstes: €1,000
+Teuerstes: €61,700
+Preisspanne: €60,700
 
 PREISÄNDERUNGEN
 ===============
@@ -24,24 +24,26 @@ Preisänderungen heute: 2
 
 📉 PREISSENKUNGEN (2)
 ==============================
-• BMW 420420i Coupé M Sport
-  €45,990 → €42,990 (-€3,000)
+• BMW 330330d Coupe
+  €6,750 → €6,000 (-€750)
 
-• BMW 420Gran Coupe M Pano Leder 360° HUD War 2030
-  €39,900 → €38,900 (-€1,000)
+• BMW 330330d xDrive Touring M Sport
+  €56,990 → €53,990 (-€3,000)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Benzin: 10
-  Diesel: 10
-  3: 1
+  Benzin: 15
+  Diesel: 13
+  2: 4
+  3: 2
+  o: 1
 
 Verkäufertypen:
-  Händler: 18
-  Privat: 3
+  Händler: 27
+  Privat: 8
 
-Generiert am: 2026-11-29 13:04:59
+Generiert am: 2026-12-06 13:01:51
 AutoScout24 Luxembourg Scraper v2.0

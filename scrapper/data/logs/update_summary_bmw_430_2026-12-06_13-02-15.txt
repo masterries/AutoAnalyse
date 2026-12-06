@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw 430
-Datum: 2026-11-29 13:05:09
+Datum: 2026-12-06 13:02:15
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 15
-Neue Listings: 1
+Gesamt gefundene Listings: 16
+Neue Listings: 2
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €46,777
-Median-Preis: €49,900
+Durchschnittspreis: €47,348
+Median-Preis: €52,400
 Günstigstes: €19,890
 Teuerstes: €59,990
 Preisspanne: €40,100
@@ -33,12 +33,12 @@ Keine Preisänderungen verfügbar.
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Benzin: 11
+  Benzin: 12
   Diesel: 4
 
 Verkäufertypen:
-  Händler: 13
+  Händler: 14
   Privat: 2
 
-Generiert am: 2026-11-29 13:05:09
+Generiert am: 2026-12-06 13:02:15
 AutoScout24 Luxembourg Scraper v2.0
