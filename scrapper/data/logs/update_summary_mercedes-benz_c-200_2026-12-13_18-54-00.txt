@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: mercedes-benz c-200
-Datum: 2026-12-06 12:58:04
+Datum: 2026-12-13 18:54:00
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 26
-Neue Listings: 5
+Gesamt gefundene Listings: 29
+Neue Listings: 7
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €34,889
-Median-Preis: €33,485
+Durchschnittspreis: €36,012
+Median-Preis: €35,470
 Günstigstes: €6,500
 Teuerstes: €56,388
 Preisspanne: €49,888
@@ -33,13 +33,13 @@ Keine Preisänderungen verfügbar.
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 22
+  Diesel: 25
   Benzin: 2
   3: 2
 
 Verkäufertypen:
-  Händler: 23
+  Händler: 26
   Privat: 3
 
-Generiert am: 2026-12-06 12:58:04
+Generiert am: 2026-12-13 18:54:00
 AutoScout24 Luxembourg Scraper v2.0

@@ -2,21 +2,21 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: audi a5
-Datum: 2026-12-06 12:59:49
+Datum: 2026-12-13 18:55:47
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 77
+Gesamt gefundene Listings: 76
 Neue Listings: 5
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €36,389
+Durchschnittspreis: €36,669
 Median-Preis: €39,990
 Günstigstes: €6,000
-Teuerstes: €66,520
-Preisspanne: €60,520
+Teuerstes: €66,050
+Preisspanne: €60,050
 
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
@@ -28,40 +28,34 @@ TOP 5 GÜNSTIGSTE LISTINGS
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 6
+Preisänderungen heute: 4
 
-📉 PREISSENKUNGEN (6)
+📉 PREISSENKUNGEN (3)
 ==============================
-• Audi A5A5 Sportback 2.0 TDI S tronic design
-  €24,900 → €24,500 (-€400)
+• Audi A5TDI quattro 150 kW S tronic
+  €55,840 → €55,341 (-€499)
 
-• Audi A5Sportback 40 TFSI Advanced OPF S tronic
-  €29,500 → €26,000 (-€3,500)
+• Audi A5Avant e-hybrid quattro 270 kW S tronic
+  €66,520 → €66,050 (-€470)
 
-• Audi A5Cabriolet S-Line 2.0 150ch/Sièges chauffant...
-  €36,990 → €35,990 (-€1,000)
+• Audi A5Avant
+  €53,980 → €51,980 (-€2,000)
 
-• Audi A5TDI Quattro Sline
-  €44,990 → €43,900 (-€1,090)
-
-• Audi A5Edition one
-  €51,580 → €51,180 (-€400)
-
-• Audi A5Avant TDI 150 kW S tronic
-  €48,050 → €47,707 (-€343)
-
-📈 PREISERHÖHUNGEN (0)
+📈 PREISERHÖHUNGEN (1)
 ==============================
+• Audi A5Avant TDI 150 kW quattro s-tronic
+  €54,763 → €56,422 (+€1,659)
+
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 45
+  Diesel: 44
   Benzin: 28
   2: 4
 
 Verkäufertypen:
   Händler: 56
-  Privat: 21
+  Privat: 20
 
-Generiert am: 2026-12-06 12:59:49
+Generiert am: 2026-12-13 18:55:47
 AutoScout24 Luxembourg Scraper v2.0

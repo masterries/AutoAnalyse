@@ -1,0 +1,136 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: volkswagen polo
+Datum: 2026-12-13 18:57:17
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 103
+Neue Listings: 16
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €16,281
+Median-Preis: €17,990
+Günstigstes: €1,600
+Teuerstes: €35,900
+Preisspanne: €34,300
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €1,600 - Volkswagen PoloPolo 1.2-12V Optique
+• €2,500 - Volkswagen Polo1.4 TDI
+• €3,500 - Volkswagen PoloPolo Classic 90 TDI Comfortline
+• €3,800 - Volkswagen PoloClassic 90 TDI Highline
+• €3,900 - Volkswagen PoloPolo 1.4 TDI Trendline
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 29
+
+📉 PREISSENKUNGEN (29)
+==============================
+• Volkswagen PoloLife+DSG+Park&Comfort+IQ-Drive+Ligh...
+  €21,490 → €19,490 (-€2,000)
+
+• Volkswagen PoloLife Polo 1.0 TSI Life // Révisée &...
+  €14,900 → €13,900 (-€1,000)
+
+• Volkswagen PoloLife+BVM+P.Assist.P.Lumiere+Air-Car...
+  €20,990 → €16,990 (-€4,000)
+
+• Volkswagen PoloLife+BVM+Park&Comf.+IQ-Drive
+  €20,490 → €16,990 (-€3,500)
+
+• Volkswagen PoloR-Line+DSG+Park&Comfort+IQ-Drive
+  €23,490 → €20,490 (-€3,000)
+
+• Volkswagen Polo1.4 TDI Trendline
+  €7,500 → €7,200 (-€300)
+
+• Volkswagen PoloPolo
+  €11,000 → €10,500 (-€500)
+
+• Volkswagen PoloPolo 1.0 TSI Life // Révisée & Gara...
+  €14,900 → €13,900 (-€1,000)
+
+• Volkswagen PoloStyle+DSG+Park&Comfort+IQ-Drive+Lig...
+  €21,990 → €19,990 (-€2,000)
+
+• Volkswagen PoloStyle+DSG+Park&Comfort+LED
+  €21,990 → €19,990 (-€2,000)
+
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive+Ligh...
+  €21,990 → €17,990 (-€4,000)
+
+• Volkswagen PoloLife+BVM+IQ-Drive+P.Ass.+Light-Ass.
+  €20,490 → €16,990 (-€3,500)
+
+• Volkswagen PoloStyle+BVM+P.Assistance+P.Lumiere+Ai...
+  €19,990 → €18,990 (-€1,000)
+
+• Volkswagen PoloStyle+BVM+Park&Com.+IQ-Drive+LED
+  €19,990 → €18,990 (-€1,000)
+
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive+Ligh...
+  €20,490 → €17,990 (-€2,500)
+
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive+Ligh...
+  €20,990 → €17,990 (-€3,000)
+
+• Volkswagen PoloStyle+DSG+Park&Comfort+LED
+  €22,990 → €20,490 (-€2,500)
+
+• Volkswagen PoloStyle+BVM+P.Assistance+P.Lumiere+Ai...
+  €20,990 → €18,990 (-€2,000)
+
+• Volkswagen PoloLife+BVM+IQ-Drive+Park&Comfort+Ligh...
+  €20,490 → €17,990 (-€2,500)
+
+• Volkswagen PoloR-Line+DSG+P.Assistance+P.Lumiere+D...
+  €24,490 → €21,490 (-€3,000)
+
+• Volkswagen PoloR-Line+DSG+P.Assistance+P.Lumiere+A...
+  €21,490 → €20,990 (-€500)
+
+• Volkswagen PoloStyle+DSG+Park&Comfort+LED
+  €22,990 → €20,490 (-€2,500)
+
+• Volkswagen PoloLife+BVM+Park&Comf.+IQ-Drive
+  €20,490 → €16,990 (-€3,500)
+
+• Volkswagen PoloR-Line+DSG+P.Assistance+P.Lumiere+A...
+  €23,490 → €20,990 (-€2,500)
+
+• Volkswagen PoloStyle+BVM+Park&Com.+IQ-Drive+LED
+  €20,490 → €17,990 (-€2,500)
+
+• Volkswagen PoloLife+BVM+Park&Comf.+IQ-Drive
+  €20,490 → €16,990 (-€3,500)
+
+• Volkswagen PoloLife+BVM+Park&Comfort+IQ-Drive
+  €21,990 → €17,990 (-€4,000)
+
+• Volkswagen PoloR-Line+DSG+P.Assistance+P.Lumiere+D...
+  €23,990 → €20,990 (-€3,000)
+
+• Volkswagen PoloR-Line+DSG+Park&Comfort+IQ-Drive
+  €23,490 → €20,490 (-€3,000)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Benzin: 80
+  Diesel: 21
+  Elektro: 2
+
+Verkäufertypen:
+  Händler: 84
+  Privat: 19
+
+Generiert am: 2026-12-13 18:57:17
+AutoScout24 Luxembourg Scraper v2.0

@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw 520
-Datum: 2026-12-06 13:02:29
+Datum: 2026-12-13 18:58:28
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 35
-Neue Listings: 1
+Gesamt gefundene Listings: 38
+Neue Listings: 4
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €42,862
-Median-Preis: €47,900
+Durchschnittspreis: €43,522
+Median-Preis: €47,935
 Günstigstes: €5,500
 Teuerstes: €72,500
 Preisspanne: €67,000
@@ -21,10 +21,10 @@ Preisspanne: €67,000
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
 • €5,500 - BMW 520520d Touring Aut.
-• €6,200 - BMW 520520d
 • €9,200 - BMW 520520i touring
 • €9,800 - BMW 520520d Touring
 • €13,000 - BMW 520520d
+• €17,000 - BMW 520520d 190 ch BVA8 Sport
 
 PREISÄNDERUNGEN
 ===============
@@ -34,12 +34,12 @@ ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
   Benzin: 18
-  Diesel: 12
-  3: 5
+  Diesel: 14
+  3: 6
 
 Verkäufertypen:
-  Händler: 26
+  Händler: 29
   Privat: 9
 
-Generiert am: 2026-12-06 13:02:29
+Generiert am: 2026-12-13 18:58:28
 AutoScout24 Luxembourg Scraper v2.0

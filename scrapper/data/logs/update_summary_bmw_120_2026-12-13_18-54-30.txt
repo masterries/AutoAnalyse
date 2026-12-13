@@ -2,21 +2,21 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: bmw 120
-Datum: 2026-12-06 12:58:35
+Datum: 2026-12-13 18:54:30
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 48
-Neue Listings: 1
+Gesamt gefundene Listings: 47
+Neue Listings: 2
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €30,684
-Median-Preis: €33,485
+Durchschnittspreis: €30,400
+Median-Preis: €32,990
 Günstigstes: €5,500
-Teuerstes: €50,650
-Preisspanne: €45,150
+Teuerstes: €48,600
+Preisspanne: €43,100
 
 TOP 5 GÜNSTIGSTE LISTINGS
 =========================
@@ -28,35 +28,38 @@ TOP 5 GÜNSTIGSTE LISTINGS
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 4
+Preisänderungen heute: 5
 
-📉 PREISSENKUNGEN (4)
+📉 PREISSENKUNGEN (5)
 ==============================
-• BMW 120120d Sport Line 3 portes 184 ch
-  €7,900 → €5,990 (-€1,910)
+• BMW 120I Pack M / Panoramique / Essence
+  €29,990 → €27,990 (-€2,000)
 
-• BMW 120d Head-Up HK HiFi DAB LED RFK
-  €35,990 → €33,990 (-€2,000)
+• BMW 120I Pack M / Panoramique / Essence
+  €29,990 → €27,990 (-€2,000)
 
-• BMW 1201.5 136ch Pack M/Toit ouvrant/Camera
-  €29,990 → €28,990 (-€1,000)
+• BMW 120I Pack M / Panoramique / Essence
+  €29,990 → €27,990 (-€2,000)
 
-• BMW 120d Head-Up HK HiFi DAB LED RFK Komfortzg. Sh...
-  €38,990 → €36,990 (-€2,000)
+• BMW 120d M Sport
+  €45,900 → €43,900 (-€2,000)
+
+• BMW 120d M Sport
+  €50,650 → €48,600 (-€2,050)
 
 📈 PREISERHÖHUNGEN (0)
 ==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Benzin: 23
-  Diesel: 12
+  Benzin: 21
+  Diesel: 13
   2: 7
   3: 6
 
 Verkäufertypen:
-  Händler: 40
+  Händler: 39
   Privat: 8
 
-Generiert am: 2026-12-06 12:58:35
+Generiert am: 2026-12-13 18:54:30
 AutoScout24 Luxembourg Scraper v2.0

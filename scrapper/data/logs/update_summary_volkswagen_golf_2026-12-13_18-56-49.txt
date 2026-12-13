@@ -1,0 +1,72 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: volkswagen golf
+Datum: 2026-12-13 18:56:49
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 164
+Neue Listings: 26
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €22,989
+Median-Preis: €23,990
+Günstigstes: €500
+Teuerstes: €64,350
+Preisspanne: €63,850
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €500 - Volkswagen GolfGolf 1.8 GL
+• €1,300 - Volkswagen GolfGolf 2.0 TDI 4Motion Trendline
+• €1,990 - Volkswagen GolfPlus VI Comfortline**PDC**
+• €2,000 - Volkswagen Golf1.9 TDI - 150 Carat 4Motion
+• €3,000 - Volkswagen Golf1.6 102 trendline
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 7
+
+📉 PREISSENKUNGEN (7)
+==============================
+• Volkswagen Golf1.2 TSI Comfortline
+  €8,995 → €8,450 (-€545)
+
+• Volkswagen GolfVW Golf 7.5 R | TÜV NEU | kein OPF ...
+  €21,999 → €21,490 (-€509)
+
+• Volkswagen Golf1.0 TSI DSG Comfortline
+  €12,500 → €11,900 (-€600)
+
+• Volkswagen GolfGolf 1.5 eTSI OPF DSG R-Line
+  €26,000 → €23,000 (-€3,000)
+
+• Volkswagen GolfLife/Navi/Side Assist/Lane Ass
+  €19,300 → €18,800 (-€500)
+
+• Volkswagen GolfLife, 2.0 TDI 116 CV, boite man
+  €28,300 → €27,900 (-€400)
+
+• Volkswagen GolfVIII GTI Edition 50
+  €52,990 → €52,480 (-€510)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Benzin: 97
+  Diesel: 50
+  2: 14
+  o: 2
+  unknown: 1
+
+Verkäufertypen:
+  Händler: 114
+  Privat: 50
+
+Generiert am: 2026-12-13 18:56:49
+AutoScout24 Luxembourg Scraper v2.0

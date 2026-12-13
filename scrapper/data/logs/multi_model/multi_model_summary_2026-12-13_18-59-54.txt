@@ -1,0 +1,303 @@
+AutoScout24 Multi-Model Update Summary
+======================================
+
+Generiert am: 2026-12-13 18:59:54
+AutoScout24 Luxembourg Scraper v2.0
+
+GESAMTÜBERSICHT
+===============
+Überwachte Fahrzeugmodelle: 25
+Gesamte aktive Listings: 1,269
+Neue Listings heute: 156
+Preisänderungen heute: 4,902
+
+🆕 MODELLE MIT NEUEN LISTINGS (20)
+==================================================
+• KIA EV6
+  📊 1 neue von 3 Listings
+  🕐 2026-12-13T18:59:42.525152
+
+• TESLA MODEL-3
+  📊 1 neue von 4 Listings
+  🕐 2026-12-13T18:59:08.673755
+
+• BMW X1
+  📊 12 neue von 94 Listings | 💰 275 Preisänderungen
+  🕐 2026-12-13T18:58:59.009875
+
+• BMW 520
+  📊 4 neue von 38 Listings
+  🕐 2026-12-13T18:58:28.035510
+
+• BMW 430
+  📊 2 neue von 16 Listings
+  🕐 2026-12-13T18:58:14.874446
+
+• BMW 420
+  📊 3 neue von 21 Listings
+  🕐 2026-12-13T18:58:05.016760
+
+• BMW 330
+  📊 3 neue von 38 Listings | 💰 281 Preisänderungen
+  🕐 2026-12-13T18:57:51.833407
+
+• BMW 320
+  📊 8 neue von 66 Listings | 💰 232 Preisänderungen
+  🕐 2026-12-13T18:57:38.051907
+
+• VOLKSWAGEN POLO
+  📊 16 neue von 103 Listings | 💰 636 Preisänderungen
+  🕐 2026-12-13T18:57:17.228028
+
+• VOLKSWAGEN GOLF
+  📊 26 neue von 164 Listings | 💰 905 Preisänderungen
+  🕐 2026-12-13T18:56:49.476171
+
+• AUDI A1
+  📊 4 neue von 84 Listings | 💰 498 Preisänderungen
+  🕐 2026-12-13T18:56:11.238743
+
+• AUDI A5
+  📊 5 neue von 76 Listings | 💰 325 Preisänderungen
+  🕐 2026-12-13T18:55:47.428132
+
+• AUDI A4
+  📊 5 neue von 44 Listings | 💰 196 Preisänderungen
+  🕐 2026-12-13T18:55:26.448127
+
+• AUDI A3
+  📊 31 neue von 165 Listings | 💰 867 Preisänderungen
+  🕐 2026-12-13T18:55:09.177194
+
+• BMW 120
+  📊 2 neue von 47 Listings | 💰 264 Preisänderungen
+  🕐 2026-12-13T18:54:30.059512
+
+• MERCEDES-BENZ C-220
+  📊 13 neue von 40 Listings | 💰 196 Preisänderungen
+  🕐 2026-12-13T18:54:13.342012
+
+• MERCEDES-BENZ C-200
+  📊 7 neue von 29 Listings
+  🕐 2026-12-13T18:54:00.072744
+
+• MERCEDES-BENZ A-200
+  📊 5 neue von 36 Listings | 💰 189 Preisänderungen
+  🕐 2026-12-13T18:53:46.780006
+
+• MERCEDES-BENZ A-180
+  📊 3 neue von 28 Listings
+  🕐 2026-12-13T18:53:33.014308
+
+• BMW 5
+  📊 5 neue von 159 Listings
+  🕐 2026-07-21T06:40:41.750302
+
+💰 MODELLE MIT PREISÄNDERUNGEN (14)
+==================================================
+• KIA EV4: 4 Änderungen
+  📉 1x gesunken (Ø 1,500€)
+
+• BMW X1: 275 Änderungen
+  📉 4x gesunken (Ø 4,889€)
+
+• BMW 330: 281 Änderungen
+  📉 1x gesunken (Ø 2,700€)
+
+• BMW 320: 232 Änderungen
+  📈 1x gestiegen (Ø 1,550€)
+  📉 3x gesunken (Ø 4,201€)
+
+• VOLKSWAGEN POLO: 636 Änderungen
+  📉 29x gesunken (Ø 2,390€)
+
+• VOLKSWAGEN GOLF: 905 Änderungen
+  📉 7x gesunken (Ø 866€)
+
+• AUDI A1: 498 Änderungen
+  📉 17x gesunken (Ø 846€)
+
+• AUDI A5: 325 Änderungen
+  📈 1x gestiegen (Ø 1,659€)
+  📉 3x gesunken (Ø 990€)
+
+• AUDI A4: 196 Änderungen
+  📉 1x gesunken (Ø 300€)
+
+• AUDI A3: 867 Änderungen
+  📉 5x gesunken (Ø 1,478€)
+
+• BMW 120: 264 Änderungen
+  📉 5x gesunken (Ø 2,010€)
+
+• MERCEDES-BENZ C-220: 196 Änderungen
+  📉 3x gesunken (Ø 853€)
+
+• MERCEDES-BENZ A-200: 189 Änderungen
+  📉 2x gesunken (Ø 750€)
+
+• BMW 530: 34 Änderungen
+
+📋 ALLE ÜBERWACHTEN FAHRZEUGMODELLE
+========================================
+✅ KIA EV6
+   📊 Listings: 3 (1 neu)
+   🕐 Letztes Update: 2026-12-13T18:59:42.525152
+   💶 Preise: Ø €33,827 | €31,500 - €36,990
+
+✅ KIA EV4
+   📊 Listings: 1 (0 neu) | 💰 4 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:59:25.696464
+   💶 Preise: Ø €42,490 | €42,490 - €42,490
+
+✅ TESLA MODEL-3
+   📊 Listings: 4 (1 neu)
+   🕐 Letztes Update: 2026-12-13T18:59:08.673755
+   💶 Preise: Ø €26,700 | €25,400 - €29,000
+
+✅ BMW X1
+   📊 Listings: 94 (12 neu) | 💰 275 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:58:59.009875
+   💶 Preise: Ø €33,991 | €6,000 - €62,750
+
+✅ BMW 520
+   📊 Listings: 38 (4 neu)
+   🕐 Letztes Update: 2026-12-13T18:58:28.035510
+   💶 Preise: Ø €43,522 | €5,500 - €72,500
+
+✅ BMW 430
+   📊 Listings: 16 (2 neu)
+   🕐 Letztes Update: 2026-12-13T18:58:14.874446
+   💶 Preise: Ø €47,348 | €19,890 - €59,990
+
+✅ BMW 420
+   📊 Listings: 21 (3 neu)
+   🕐 Letztes Update: 2026-12-13T18:58:05.016760
+   💶 Preise: Ø €32,925 | €15,900 - €48,990
+
+✅ BMW 330
+   📊 Listings: 38 (3 neu) | 💰 281 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:57:51.833407
+   💶 Preise: Ø €38,037 | €1,000 - €61,700
+
+✅ BMW 320
+   📊 Listings: 66 (8 neu) | 💰 232 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:57:38.051907
+   💶 Preise: Ø €29,867 | €2,663 - €59,900
+
+✅ VOLKSWAGEN POLO
+   📊 Listings: 103 (16 neu) | 💰 636 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:57:17.228028
+   💶 Preise: Ø €16,281 | €1,600 - €35,900
+
+✅ VOLKSWAGEN GOLF
+   📊 Listings: 164 (26 neu) | 💰 905 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:56:49.476171
+   💶 Preise: Ø €22,989 | €500 - €64,350
+
+✅ AUDI A1
+   📊 Listings: 84 (4 neu) | 💰 498 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:56:11.238743
+   💶 Preise: Ø €24,802 | €8,900 - €37,900
+
+✅ AUDI A5
+   📊 Listings: 76 (5 neu) | 💰 325 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:55:47.428132
+   💶 Preise: Ø €36,669 | €6,000 - €66,050
+
+✅ AUDI A4
+   📊 Listings: 44 (5 neu) | 💰 196 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:55:26.448127
+   💶 Preise: Ø €19,212 | €1,200 - €36,990
+
+✅ AUDI A3
+   📊 Listings: 165 (31 neu) | 💰 867 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:55:09.177194
+   💶 Preise: Ø €29,476 | €850 - €120,000
+
+✅ BMW 120
+   📊 Listings: 47 (2 neu) | 💰 264 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:54:30.059512
+   💶 Preise: Ø €30,400 | €5,500 - €48,600
+
+✅ MERCEDES-BENZ C-220
+   📊 Listings: 40 (13 neu) | 💰 196 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:54:13.342012
+   💶 Preise: Ø €40,210 | €5,900 - €64,996
+
+✅ MERCEDES-BENZ C-200
+   📊 Listings: 29 (7 neu)
+   🕐 Letztes Update: 2026-12-13T18:54:00.072744
+   💶 Preise: Ø €36,012 | €6,500 - €56,388
+
+✅ MERCEDES-BENZ A-200
+   📊 Listings: 36 (5 neu) | 💰 189 Preisänderungen
+   🕐 Letztes Update: 2026-12-13T18:53:46.780006
+   💶 Preise: Ø €28,791 | €4,000 - €43,990
+
+✅ MERCEDES-BENZ A-180
+   📊 Listings: 28 (3 neu)
+   🕐 Letztes Update: 2026-12-13T18:53:33.014308
+   💶 Preise: Ø €22,763 | €4,900 - €41,705
+
+✅ KIA EV9
+   📊 Listings: 1 (0 neu)
+   🕐 Letztes Update: 2026-12-06T13:03:55.362774
+   💶 Preise: Ø €69,900 | €69,900 - €69,900
+
+✅ KIA EV5
+   📊 Listings: 1 (0 neu)
+   🕐 Letztes Update: 2026-11-01T11:13:11.289186
+   💶 Preise: Ø €52,022 | €52,022 - €52,022
+
+✅ KIA EV3
+   📊 Listings: 1 (0 neu)
+   🕐 Letztes Update: 2026-10-07T11:03:58.793957
+   💶 Preise: Ø €42,874 | €42,874 - €42,874
+
+✅ BMW 5
+   📊 Listings: 159 (5 neu)
+   🕐 Letztes Update: 2026-07-21T06:40:41.750302
+   💶 Preise: Ø €41,380 | €7,500 - €144,990
+
+✅ BMW 530
+   📊 Listings: 10 (0 neu) | 💰 34 Preisänderungen
+   🕐 Letztes Update: 2025-12-04T04:40:56.511083
+   💶 Preise: Ø €26,114 | €12,300 - €57,490
+
+🏆 TOP 10 GÜNSTIGSTE ANGEBOTE (Alle Modelle)
+==================================================
+ 1. €     500 - VOLKSWAGEN GOLF
+    Volkswagen GolfGolf 1.8 GL
+
+ 2. €     850 - AUDI A3
+    Audi A31.8 Ambiente
+
+ 3. €   1,000 - BMW 330
+    BMW 330330xd touring
+
+ 4. €   1,100 - AUDI A3
+    Audi A31.9 TDI 105 DPF Ambiente
+
+ 5. €   1,200 - AUDI A4
+    Audi A4Avant 2.0
+
+ 6. €   1,300 - VOLKSWAGEN GOLF
+    Volkswagen GolfGolf 2.0 TDI 4Motion Trendline
+
+ 7. €   1,600 - VOLKSWAGEN POLO
+    Volkswagen PoloPolo 1.2-12V Optique
+
+ 8. €   1,990 - VOLKSWAGEN GOLF
+    Volkswagen GolfPlus VI Comfortline**PDC**
+
+ 9. €   2,000 - AUDI A4
+    Audi A4A4 1.8 T
+
+10. €   2,000 - AUDI A3
+    Audi A3Sportback 2.0TDI Ambition
+
+
+============================================================
+Generiert am: 2026-12-13 18:59:54
+AutoScout24 Luxembourg Multi-Model Scraper v2.0

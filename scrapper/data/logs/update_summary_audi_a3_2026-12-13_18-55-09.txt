@@ -1,0 +1,65 @@
+AutoScout24 Scraping Update Summary
+=====================================
+
+Fahrzeug: audi a3
+Datum: 2026-12-13 18:55:09
+Scraper Version: 2.0
+
+NEUE LISTINGS
+=============
+Gesamt gefundene Listings: 165
+Neue Listings: 31
+
+PREISSTATISTIKEN
+================
+Durchschnittspreis: €29,476
+Median-Preis: €25,970
+Günstigstes: €850
+Teuerstes: €120,000
+Preisspanne: €119,150
+
+TOP 5 GÜNSTIGSTE LISTINGS
+=========================
+• €850 - Audi A31.8 Ambiente
+• €1,100 - Audi A31.9 TDI 105 DPF Ambiente
+• €2,000 - Audi A3Sportback 2.0TDI Ambition
+• €2,800 - Audi A3A3 2.0 TDI Sportback DPF Ambiente
+• €4,300 - Audi A32.0 TDI DPF S tronic line Sportpaket (plus)
+
+PREISÄNDERUNGEN
+===============
+Preisänderungen heute: 5
+
+📉 PREISSENKUNGEN (5)
+==============================
+• Audi A3SPORTBACK 35 TDI S line MY 2025 Pano SONOS
+  €35,990 → €32,990 (-€3,000)
+
+• Audi A32.0 TDI 170 DPF Quattro S line
+  €8,390 → €7,999 (-€391)
+
+• Audi A3A3 35 TFSI Sportback
+  €23,900 → €21,900 (-€2,000)
+
+• Audi A3SB+S-Line+TFSI+S-Tronic+P.Business-Plus+Nav...
+  €30,490 → €29,990 (-€500)
+
+• Audi A3Sportback
+  €32,480 → €30,980 (-€1,500)
+
+📈 PREISERHÖHUNGEN (0)
+==============================
+ZUSÄTZLICHE INFORMATIONEN
+=========================
+Kraftstofftypen:
+  Benzin: 86
+  Diesel: 59
+  2: 14
+  o: 6
+
+Verkäufertypen:
+  Händler: 123
+  Privat: 42
+
+Generiert am: 2026-12-13 18:55:09
+AutoScout24 Luxembourg Scraper v2.0

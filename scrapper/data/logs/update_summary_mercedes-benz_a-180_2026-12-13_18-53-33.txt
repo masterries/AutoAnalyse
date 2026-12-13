@@ -2,18 +2,18 @@ AutoScout24 Scraping Update Summary
 =====================================
 
 Fahrzeug: mercedes-benz a-180
-Datum: 2026-12-06 12:57:37
+Datum: 2026-12-13 18:53:33
 Scraper Version: 2.0
 
 NEUE LISTINGS
 =============
-Gesamt gefundene Listings: 33
-Neue Listings: 4
+Gesamt gefundene Listings: 28
+Neue Listings: 3
 
 PREISSTATISTIKEN
 ================
-Durchschnittspreis: €22,593
-Median-Preis: €23,990
+Durchschnittspreis: €22,763
+Median-Preis: €23,740
 Günstigstes: €4,900
 Teuerstes: €41,705
 Preisspanne: €36,805
@@ -28,25 +28,17 @@ TOP 5 GÜNSTIGSTE LISTINGS
 
 PREISÄNDERUNGEN
 ===============
-Preisänderungen heute: 1
+Keine Preisänderungen verfügbar.
 
-📉 PREISSENKUNGEN (1)
-==============================
-• Mercedes-Benz A 180A 180 CDI Autotronic Avantgarde...
-  €4,990 → €4,900 (-€90)
-
-📈 PREISERHÖHUNGEN (0)
-==============================
 ZUSÄTZLICHE INFORMATIONEN
 =========================
 Kraftstofftypen:
-  Diesel: 23
+  Diesel: 19
   Benzin: 9
-  2: 1
 
 Verkäufertypen:
-  Händler: 23
-  Privat: 10
+  Händler: 19
+  Privat: 9
 
-Generiert am: 2026-12-06 12:57:37
+Generiert am: 2026-12-13 18:53:33
 AutoScout24 Luxembourg Scraper v2.0

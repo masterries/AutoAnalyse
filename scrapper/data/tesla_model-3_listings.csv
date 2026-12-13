@@ -1,4 +1,5 @@
 id,listing_id,make,model,title,url,price,mileage,fuel_type,first_registration,power,transmission,seller_type,location,scraped_date,scraped_timestamp,is_active,created_at,updated_at
-9789,c2dddb09-681c-456e-9480-ec757da90e01,tesla,model-3,Tesla Model 3Model 3  JUSQU'A 36MOIS DE GARANTIE POSSIBLE,,25400.0,90000,Elektro,06-2020,,,Händler,,2026-12-06T13:03:08.186366,1796562188,1,2026-08-23 04:49:16,2026-12-06 13:03:11
-11297,fb9f66e6-b4cb-49e5-aefb-c3403160e0dc,tesla,model-3,Tesla Model 3Dual Motor Performance,,29000.0,138000,Elektro,12-2020,,,Privat,,2026-12-06T13:03:08.187046,1796562188,1,2026-11-15 11:54:37,2026-12-06 13:03:11
-11298,2c7a8c7f-3578-44a0-953c-a5d28e930595,tesla,model-3,Tesla Model 3MODEL 3 Performance Dual Motor AWD,,26500.0,55580,Elektro,12-2021,,,Privat,,2026-12-06T13:03:08.187526,1796562188,1,2026-11-15 11:54:37,2026-12-06 13:03:11
+9789,c2dddb09-681c-456e-9480-ec757da90e01,tesla,model-3,Tesla Model 3Model 3  JUSQU'A 36MOIS DE GARANTIE POSSIBLE,,25400.0,90000,Elektro,06-2020,,,Händler,,2026-12-13T18:59:05.472201,1797188345,1,2026-08-23 04:49:16,2026-12-13 18:59:08
+11297,fb9f66e6-b4cb-49e5-aefb-c3403160e0dc,tesla,model-3,Tesla Model 3Dual Motor Performance,,29000.0,138000,Elektro,12-2020,,,Privat,,2026-12-13T18:59:05.472484,1797188345,1,2026-11-15 11:54:37,2026-12-13 18:59:08
+11298,2c7a8c7f-3578-44a0-953c-a5d28e930595,tesla,model-3,Tesla Model 3MODEL 3 Performance Dual Motor AWD,,26500.0,55580,Elektro,12-2021,,,Privat,,2026-12-13T18:59:05.472739,1797188345,1,2026-11-15 11:54:37,2026-12-13 18:59:08
+11734,99c8b86e-b8eb-4e6d-9dc1-7aa27481b895,tesla,model-3,Tesla Model 3LONG RANGE AWD DUAL MOTOR,,25900.0,110000,Elektro,03-2021,,,Händler,,2026-12-13T18:59:05.471818,1797188345,1,2026-12-13 18:59:08,2026-12-13 18:59:08
